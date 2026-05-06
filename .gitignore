@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.key
+*.pem
+id_rsa
+id_ed25519
+*.log
+.claude/
+runs/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
